@@ -184,7 +184,7 @@ p.note { display: none; }
 
 <div class="media-container">
 
-<h2><span class="yellow">2026/Dec/07日、いつもの朝日、犬には兄弟揃って見られました</span></h2>
+<h2><span class="yellow">2026/Dec/07日、いつもの朝日、犬には兄弟揃って2匹に見られました</span></h2>
 <a href="20261208_00001.jpeg" target="_blank"><img src="20261208_00001.jpeg" alt="サンプル画像" class="responsive-media"></a>
 
 <h2><span class="yellow">日中は素晴らしいお天気で、国道沿いのお宅も青空バックに映えました</span></h2>
